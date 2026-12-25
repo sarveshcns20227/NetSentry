@@ -1,0 +1,55 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+
+# Network captures
+*.pcap
+*.pcapng
+captures/*
+
+# Exports and generated reports
+exports/*
+*.csv
+
+# Application logs
+logs/*
+*.log
+
+# Backup source files
+*_backup.py
+*_before_*.py
+
+# Testing and temporary files
+.pytest_cache/
+.coverage
+htmlcov/
+*.tmp
+*.bak
+
+# Build and packaging output
+build/
+dist/
+*.spec
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
