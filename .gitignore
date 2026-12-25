@@ -53,3 +53,7 @@ dist/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Release packages
+release/
+*.zip
